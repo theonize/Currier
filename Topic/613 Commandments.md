@@ -6,11 +6,11 @@
 - No canonical list exists. Enumerators (Halakhot Gedolot, Saadia, Maimonides, Nachmanides, Sefer ha-Chinukh) agree on the total but not the contents; the number came first, the lists were built to fit.
 - This file follows **Maimonides** (Rambam, 12th c.), arranged by the 14 books of his *Mishneh Torah*; it is the most widely used enumeration.
 - Many items are rabbinic *readings* rather than the plain sense of the verse (e.g. #76 Shema, #79-80 tefillin, #195-196 meat & milk, #473 "do not steal" = kidnapping). The cited verse is the traditional proof-text, not always a self-evident command.
-- All 613 are drawn from Exodus-Deuteronomy, except three from Genesis (#86 alt., #125, #194).
+- All 613 are drawn from Exodus-Deuteronomy, except two from Genesis (#125, #194); #86 has a Genesis parallel.
 
 **Key:** `P` = positive, `N` = negative. References use English versification (Hebrew numbering differs in Ex 20-22, Lev 5-6, Num 30, Deut 5, 13, 23).
 
-**Caveat:** compiled from memory without access to a reference copy; wording is paraphrase. Spot-check a verse before leaning on it.
+**Verification:** every reference was read against the KJV text. Each cited verse exists and carries the subject of its entry, either plainly or by the traditional reading. Not verified: that each proof-text is the one Maimonides himself cites, since the list was compiled from memory and not collated against a published edition of the *Sefer ha-Mitzvot*. Wording is paraphrase.
 
 ---
 
@@ -54,7 +54,7 @@
 29. N · Do not make an idol for yourself [Ex 20:4]
 30. N · Do not make an idol for others [Lev 19:4]
 31. N · Do not make human figures, even for ornament [Ex 20:23]
-32. N · Do not lead a city into idolatry [Deut 13:13]
+32. N · Do not lead a city into idolatry [Deut 13:13] (cf. [Ex 23:13])
 33. P · Burn a city that has turned to idolatry [Deut 13:16]
 34. N · Do not rebuild it [Deut 13:16]
 35. N · Do not benefit from its spoil [Deut 13:17]
@@ -320,7 +320,7 @@
 254. N · Do not set apart the gifts out of order [Ex 22:29]
 255. N · A non-priest shall not eat the heave offering [Lev 22:10]
 256. N · A priest's hired hand or sojourner shall not eat it [Lev 22:10]
-257. N · An uncircumcised priest shall not eat it [Ex 12:48]
+257. N · An uncircumcised priest shall not eat it [Ex 12:48] (by analogy from the Passover rule; the verse does not mention heave offering)
 258. N · An unclean priest shall not eat it [Lev 22:4]
 259. N · A priest's daughter married to an outsider shall not eat it [Lev 22:12]
 260. P · Give the first tithe to the Levite [Num 18:24]
@@ -626,7 +626,7 @@
 509. P · Supply him generously when he goes free [Deut 15:14]
 510. N · Do not send him away empty-handed [Deut 15:13]
 511. P · Let the Hebrew maidservant be redeemed [Ex 21:8]
-512. P · Her master (or his son) shall betroth her [Ex 21:8]
+512. P · Her master (or his son) shall betroth her [Ex 21:8-9]
 513. N · He shall not sell her [Ex 21:8]
 514. P · Foreign slaves serve permanently (unless maimed) [Lev 25:46]
 515. N · Do not hand back a fugitive slave [Deut 23:15]
@@ -744,7 +744,7 @@
 605. P · Designate a place outside the camp for a latrine [Deut 23:12]
 606. P · Carry a spade with your gear [Deut 23:13]
 607. P · Appoint a priest to address the army [Deut 20:2]
-608. P · The newly married (or one with a new house or vineyard) is free for one year [Deut 24:5]
+608. P · The newly married (or one with a new house or vineyard) is free for one year [Deut 24:5] (house and vineyard from [Deut 20:5-7])
 609. N · Lay no public or military duty on him [Deut 24:5]
 610. N · Do not fear or panic in battle [Deut 20:3]
 611. P · Apply the law of the captive woman [Deut 21:11]
@@ -755,7 +755,7 @@
 
 ## Observations
 
-- **Distribution by book** is lopsided: Leviticus and Deuteronomy carry the bulk; Genesis contributes three.
+- **Distribution by book** (primary proof-text): Leviticus 243, Deuteronomy 202, Exodus 109, Numbers 57, Genesis 2.
 - **Temple-dependent:** roughly books 8-10 (Service, Sacrifices, Purity) and much of 7 cannot be performed without sanctuary, priesthood, or land. A commonly cited estimate is that fewer than half of the 613 are practicable today.
 - **Doubling:** many laws appear as a P/N pair on one verse (rest / do no work; leave / do not gather). The count of distinct *subjects* is far below 613.
 - **Summaries within Scripture** move the other direction, compressing rather than itemizing:
