@@ -659,7 +659,7 @@
 534. N · Do not lend at interest [Lev 25:37]
 535. N · Do not borrow at interest [Deut 23:19]
 536. N · Do not take part in an interest loan (surety, witness, scribe) [Ex 22:25]
-537. P · Interest may be taken from the foreigner [Deut 23:20]
+537. P · Take interest on a loan to the foreigner (Maimonides reads this as command; others, e.g. Nachmanides, as permission only) [Deut 23:20]
 
 ### Claims and inheritance
 538. P · Judge disputed claims [Ex 22:9]
